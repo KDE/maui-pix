@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the maui-pix package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: maui-pix\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-06-08 09:51+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -33,7 +34,7 @@ msgstr "Izstrādātājs"
 msgid ""
 "There are multiple windows still open. Are you sure you want to close the "
 "application?"
-msgstr "Ir atvērti vairāki logi. Vai tiešām vēlaties aizvērt šo programmu?"
+msgstr "Ir atvērti vairāki logi. Vai tiešām vēlaties aizvērt šo lietotni?"
 
 #: src/main.qml:133
 #, kde-format
@@ -181,7 +182,7 @@ msgstr "Nosaukums"
 #: src/view_models/PixGrid.qml:156
 #, kde-format
 msgid "Modified"
-msgstr "Modificēts"
+msgstr "Mainīts"
 
 #: src/view_models/PixGrid.qml:166
 #, kde-format
